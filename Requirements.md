@@ -8,7 +8,8 @@ Admin:
 
 Customer:
 - Possibility of viewing GUI;
-- Possibility of ordering and purchasing products;
+- Possibility of ordering products;
+- Possibility of purchasing products;
 
 Worker:
 - CRU system;
